@@ -7,7 +7,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/config v1.33.23
 	github.com/aws/aws-sdk-go-v2/service/cognitoidentityprovider v1.80.2
 	github.com/charmbracelet/log v1.0.1
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.0
 	github.com/stretchr/testify v1.12.1
 )
 
