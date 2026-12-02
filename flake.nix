@@ -56,7 +56,7 @@
             "-X main.version=${version}"
           ];
           doCheck = true;
-          vendorHash = "sha256-fS6rzO14GuadqCJkz5U1hIa/qRmr9z3zBZJo2S20DOY=";
+          vendorHash = "sha256-S6WVAnGyAuuU56yXsXblpXNS1sqZ2svpKHhAttLs+Y0=";
           nativeBuildInputs = [
             pkgs.installShellFiles
           ];
