@@ -29,11 +29,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796069867,
-        "narHash": "sha256-OIniO1bOfxJeFfcCjwp7cifcOGkimzcqTHn0p77Pv40=",
+        "lastModified": 1797141047,
+        "narHash": "sha256-F4adxpRAwnfpaKcfpypc30F1DE2CoXq3OTBA9yfNpvs=",
         "owner": "zimeg",
         "repo": "nur-packages",
-        "rev": "a604e52aa260e3a73db5e14a55060dcf18ed2c67",
+        "rev": "661d9792d5746338df66cf93344b1d1bd72cffa7",
         "type": "github"
       },
       "original": {
