@@ -20,7 +20,7 @@ to [Semantic Versioning][semver].
 - Test updates to dependencies inline to avoid multiple runner
 - Checkout code before test updates to CI script dependencies
 - Preserve default error wrapper checks for added test helpers
-- Keep the original copyright year and stop annual updating
+- Keep the original copyright year and stop with annual updates
 
 ## [1.1.3] - 2025-08-16
 
